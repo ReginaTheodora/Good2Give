@@ -4,7 +4,7 @@ A mobile app concept that helps people check whether an unwanted item is suitabl
 
 Group project for INFO3315 (Human-Computer Interaction) at the University of Sydney, 2026. Supports **UN SDG 12.5**: substantially reduce waste through prevention, reduction, recycling and reuse.
 
-🔗 **[Try the interactive Figma prototype](PASTE-FIGMA-LINK-HERE)**
+🔗 **[Try the interactive Figma prototype](https://www.figma.com/proto/bzzw6ZjuxTwBvVIHhLWXIa/Good2Give_Prototype?node-id=89-757&p=f&t=BW9h8hPCP9iZDlMp-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=89%3A757&show-proto-sidebar=1)**
 
 ---
 
